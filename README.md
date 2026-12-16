@@ -1,3 +1,3 @@
 # Resume - Satish Upadhyaya
 
-Current as of **Summer 2022**.
+Current as of **December 2026**.
